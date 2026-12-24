@@ -1,0 +1,6 @@
+build/
+hospital
+database.txt
+
+*.o
+*.exe
